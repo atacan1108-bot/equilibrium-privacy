@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equilibrium – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 48px 24px;
+    }
+    .container { max-width: 680px; margin: 0 auto; }
+    .logo { display: flex; align-items: center; gap: 10px; margin-bottom: 40px; }
+    .logo-icon {
+      width: 36px; height: 36px; background: #4f46e5;
+      border-radius: 10px; display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+    }
+    .logo-name { font-size: 22px; font-weight: 700; color: #fff; }
+    h1 { font-size: 28px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+    .subtitle { color: #64748b; font-size: 14px; margin-bottom: 40px; }
+    h2 { font-size: 17px; font-weight: 600; color: #c7d2fe; margin: 32px 0 10px; }
+    p { color: #94a3b8; margin-bottom: 12px; font-size: 15px; }
+    ul { color: #94a3b8; font-size: 15px; padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    .highlight {
+      background: #1e293b; border: 1px solid #334155;
+      border-radius: 12px; padding: 20px 24px; margin: 32px 0;
+    }
+    .highlight p { color: #cbd5e1; margin: 0; }
+    footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid #1e293b; }
+    footer p { font-size: 13px; color: #475569; }
+    a { color: #818cf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <div class="logo-icon">⚡</div>
+      <span class="logo-name">Equilibrium</span>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last updated: June 2, 2026</p>
+
+    <div class="highlight">
+      <p><strong style="color:#fff">Short version:</strong> Equilibrium is a personal desktop application. All data — including any data fetched from WHOOP — stays entirely on your device. Nothing is transmitted to any server or third party.</p>
+    </div>
+
+    <h2>1. What Equilibrium Is</h2>
+    <p>Equilibrium is a personal productivity desktop application for macOS that helps you plan and balance work, life, and training. It optionally integrates with the WHOOP API to display your recovery, sleep, and strain data alongside your schedule.</p>
+
+    <h2>2. Data We Collect</h2>
+    <p>Equilibrium collects no data on behalf of any organization or developer. The application stores the following information <strong>locally on your device only</strong>:</p>
+    <ul>
+      <li>Time blocks and schedule data you enter</li>
+      <li>Weekly goals you configure</li>
+      <li>WHOOP OAuth tokens (stored in your macOS user data directory)</li>
+      <li>WHOOP health metrics fetched on your request (recovery score, HRV, sleep, strain)</li>
+    </ul>
+
+    <h2>3. WHOOP Integration</h2>
+    <p>When you choose to connect your WHOOP account, Equilibrium uses the official WHOOP OAuth 2.0 flow. Your WHOOP credentials (username and password) are entered directly on WHOOP's website — Equilibrium never sees them. Only the resulting OAuth access token is stored locally on your device to make API requests on your behalf.</p>
+    <p>WHOOP data fetched by the application (recovery scores, sleep data, strain) is stored only in memory and on your local device. It is never transmitted to any third party.</p>
+
+    <h2>4. Data Sharing</h2>
+    <p>Equilibrium does not share any data with any third party. There are no analytics, tracking pixels, advertising networks, or external servers involved.</p>
+
+    <h2>5. Data Storage</h2>
+    <p>All application data is stored locally in your macOS user data directory (<code style="color:#a5b4fc">~/Library/Application Support/equilibrium/</code>). You can delete this data at any time by removing that folder.</p>
+
+    <h2>6. Your Rights</h2>
+    <p>Since all data is stored locally on your own device, you have full control. You may:</p>
+    <ul>
+      <li>Disconnect your WHOOP account at any time from within the app</li>
+      <li>Delete all app data by removing the application data folder</li>
+      <li>Revoke WHOOP API access from your WHOOP account settings</li>
+    </ul>
+
+    <h2>7. Security</h2>
+    <p>OAuth tokens are stored in your local user data directory, which is protected by your macOS user account permissions. We recommend keeping your macOS account secure with a strong password.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>This policy may be updated to reflect changes in the application. The date at the top of this page will reflect when it was last revised.</p>
+
+    <h2>9. Contact</h2>
+    <p>Equilibrium is a personal tool. For questions, you can reach out via the application's repository or the developer directly.</p>
+
+    <footer>
+      <p>Equilibrium — Personal Work/Life/Training Balance Planner</p>
+      <p style="margin-top:4px">This application is not affiliated with or endorsed by WHOOP, Inc.</p>
+    </footer>
+  </div>
+</body>
+</html>
